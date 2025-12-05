@@ -25,7 +25,8 @@ def get_wallet_balance():
                 print(e)
         else:
             raise Exception("Requests returned unaccepted response", json_response["message"])
-
+    else:
+        raise Exception(f"Failed to get Status 200 when fetching '{params["address"]}' wallet information.")
 
     return eth_balance
 

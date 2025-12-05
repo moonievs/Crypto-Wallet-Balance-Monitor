@@ -13,4 +13,4 @@ CMC_HEADERS = {
   'X-CMC_PRO_API_KEY': CMC_API,
 }
 
-ADDRESS_QUERY = "0xa0be6fab6b0a61a5abab1efbc2af80a00befc971"
+ADDRESS_QUERY = os.getenv("ADDRESS")
